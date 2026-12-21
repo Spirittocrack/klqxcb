@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+nova_market.sqlite3
